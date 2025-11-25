@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Our Little Anniversary Site 🌹</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio id="bg-music" src="music1.mp3" loop preload="auto"></audio>
+
+<div class="top-controls">
+  <button id="play-btn" aria-label="Play music">▶️ Play Music</button>
+  <button id="mute-btn" aria-label="Mute music" style="display:none">🔈 Mute</button>
+</div>
+
+<div class="stage">
+  <!-- PAGE 1 -->
+  <section id="page1" class="page active">
+    <div class="card">
+      <h1 class="title">Happy One Year, Babyyy! 🎉🌹</h1>
+      <div class="photo-wrap">
+        <img src="images/poto1.jpg" alt="our first picture together">
+      </div>
+      <div class="paper">
+        <p class="letter">babyyy😚🌹 happyyy one yearr anniversary forr us❣️🎉
+i still can’tt believee we made it this far my lovee💗✨ one wholeee yearr of choosing each other, holdingg on, and lovingg through every high and low🌙💞 sometimes i look back and think… <em>wow babyy, after everything, we’re still heree</em>😚🌷 and that means the whole world to me✨💋
+
+our relationship was never perfectt pero it’s real, it’s strongg, it’s ours💞🌹 ... (love letter continues)</p>
+      </div>
+
+      <div class="controls">
+        <button class="next" data-to="page2">Next Page ➜</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2 -->
+  <section id="page2" class="page">
+    <div class="card">
+      <h1 class="title">firstt picture you give to me 🌹📸</h1>
+      <p class="sub">A tiny gallery of the cutest moments you sent — tiny chaos, big love. 💕</p>
+
+      <div class="gallery">
+        <div class="gimg"><img src="images/poto2.jpg" alt="poto2"></div>
+        <div class="gimg"><img src="images/poto3.jpg" alt="poto3"></div>
+        <div class="gimg"><img src="images/poto4.jpg" alt="poto4"></div>
+      </div>
+
+      <div class="controls">
+        <button class="prev" data-to="page1">◀ Back</button>
+        <button class="next" data-to="page3">Next Page ➜</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 3 -->
+  <section id="page3" class="page">
+    <div class="card">
+      <h1 class="title">thee reason i always love you everydayy ❣️💋</h1>
+
+      <ul class="reasons">
+        <li>❤️ <strong>Your kindness</strong> — it melts my heart every time you smile at small things.</li>
+        <li>💫 <strong>Your strength</strong> — you stand tall even when life is messy. that's sexy.</li>
+        <li>😂 <strong>Your silly side</strong> — you make silly faces and suddenly all problems are tiny.</li>
+        <li>📞 <strong>Your voice</strong> — one call and my brain turns to mush (in the best way).</li>
+        <li>🤝 <strong>Your loyalty</strong> — you choose us, again and again. that's everything.</li>
+        <li>🍜 <strong>Your goofy food habits</strong> — you eat noodles like a queen and i love it.</li>
+        <li>🌙 <strong>Your hugs</strong> — feel like home, like wifi that never fails.</li>
+      </ul>
+
+      <p class="funny">(Bonus reason: you're the only person who laughs at my weird jokes. I'm counting that as true love.) 😂💘</p>
+
+      <div class="controls">
+        <button class="prev" data-to="page2">◀ Back</button>
+        <button class="next" data-to="page4">Next Page ➜</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 4 -->
+  <section id="page4" class="page">
+    <div class="card">
+      <h1 class="title">kisses & messages — english + tagalog 💌</h1>
+
+      <div class="msg-block">
+        <h3>English</h3>
+        <p class="message">My love, every day with you feels like a secret the stars decided to share. You make small moments shine — the coffee, the call, the quiet. I promise to keep choosing you, to laugh with you, and to hold you even on the cloudy days. Forever sounds small when I think of us.</p>
+
+        <h3>Tagalog</h3>
+        <p class="message">Mahal, bawat araw kasama ka ay parang regalo mula sa langit. Ikaw ang dahilan ng mga ngiti ko, ang lakas ko sa bawat sulok ng buhay. Pipiliin pa rin kita, aalagaan kita, at mamahalin habang buhay. Salamat na nandiyan ka palagi.</p>
+      </div>
+
+      <div class="controls">
+        <button class="prev" data-to="page3">◀ Back</button>
+        <button class="home" data-to="page1">🏠 Home</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- cute floating hearts -->
+<div id="floating"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
